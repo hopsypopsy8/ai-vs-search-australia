@@ -7,7 +7,7 @@ A recommended business counts as "on page 1" of an engine if its own website is 
 that engine's organic top 10, or it appears in that engine's map pack, for the same
 question. Ads never count. The on_*_p1 columns in recommendations.csv hold that check.
 """
-import csv, os, sys
+import csv, os, re, sys
 from collections import defaultdict
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
@@ -87,6 +87,41 @@ def main():
             ov = [len(names[(q,a)] & names[(q,b)]) / len(names[(q,a)] | names[(q,b)]) for q in qs for a, b in pairs]
             same = sum(top.get((q,a)) == top.get((q,b)) for q in qs for a, b in pairs)
             print(f"{ai:20} {pct(sum(ov), len(ov)):>8} {same:>6} of {len(qs)*len(pairs)}")
+
+    print("\n7. Short search vs real sentence: a fairer comparison")
+    print("   Long sentences typed into a search engine return mostly articles and forums, so their page 1")
+    print("   holds few businesses. Here each business from a real-sentence answer is also checked against")
+    print("   page 1 of the SHORT search for the same topic and round.")
+    sr = load("search_results.csv", rnd)
+    norm = lambda t: re.sub(r"[^a-z0-9]", "", t.lower())
+    def on_p1(biz, key, q, rd):
+        rows = [x for x in sr if x["question_id"] == q and x["round"] == rd]
+        org = {x["domain"] for x in rows if x["result_type"] == "organic" and int(x["position"]) <= 10}
+        k = key.lower()
+        if k and any(k in d for d in org): return 1
+        nb = norm(biz); maps = [norm(x["name"]) for x in rows if x["result_type"] == "map_pack"]
+        return int(bool(nb) and any(m and (nb in m or m in nb) for m in maps))
+    print(f"{'AI':20} {'long search p1':>15} {'short search p1':>16} {'short/long overlap':>19}")
+    for ai in AIS:
+        L = [x for x in rec if x["ai"] == ai and style[x["question_id"]] == "Real sentence"]
+        own = sum(int(x["on_any_p1"]) for x in L)
+        sh = sum(on_p1(x["business"], x["website_key"], x["question_id"].replace("-long", "-short"), x["round"]) for x in L)
+        ov = []
+        for q in {x["question_id"] for x in L}:
+            for rd in {x["round"] for x in rec}:
+                a = {x["business"] for x in rec if x["ai"] == ai and x["question_id"] == q.replace("-long", "-short") and x["round"] == rd}
+                b = {x["business"] for x in rec if x["ai"] == ai and x["question_id"] == q and x["round"] == rd}
+                if a | b: ov.append(len(a & b) / len(a | b))
+        print(f"{ai:20} {pct(own, len(L)):>15} {pct(sh, len(L)):>16} {pct(sum(ov), len(ov)):>19}")
+    print("   overlap = businesses in both the short and the long answer / businesses in either (same AI, same round)")
+    print("\n   Share of organic top-10 results that are a business the AIs recommended for that topic")
+    for st in ("Short search", "Real sentence"):
+        hit = tot = 0
+        for q in [k for k, v in style.items() if v == st]:
+            keys = {x["website_key"].lower() for x in rec if x["question_id"][:2] == q[:2] and x["website_key"]}
+            org = [x["domain"] for x in sr if x["question_id"] == q and x["result_type"] == "organic" and int(x["position"]) <= 10]
+            tot += len(org); hit += sum(any(k in d for k in keys) for d in org)
+        print(f"   {st:15} {pct(hit, tot)}")
 
 if __name__ == "__main__":
     main()

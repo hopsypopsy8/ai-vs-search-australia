@@ -51,6 +51,41 @@ Same question, same AI, different run. Overlap is the businesses named in both r
 
 Rounds 2 and 3 were run on the same day, so they are closer to each other than either is to round 1.
 
+### Short search vs a specific question
+
+Each topic was asked as a short keyword search and as a real sentence with needs and a budget (see [The questions](#the-questions)).
+
+**Specific questions get different businesses.** For the same topic and round, only 13–29% of the businesses an AI named appeared in both its short and its specific answer. Specific answers are also shorter lists.
+
+| AI answer engine | Businesses in both short and specific answers | Avg businesses, short | Avg businesses, specific |
+|---|---:|---:|---:|
+| Google AI Overview | 25% | 5.1 | 4.1 |
+| Perplexity | 29% | 9.1 | 5.2 |
+| Claude | 29% | 5.2 | 4.6 |
+| ChatGPT | 13% | 5.1 | 3.2 |
+
+**Specific answers rank less, but part of that is how search engines handle long sentences.** A whole sentence typed into Google, Bing or Brave mostly returns articles, forums and comparison sites: only 15% of their organic top-10 results were businesses the AIs recommended for that topic, against 39% for the short searches. Nobody searches the full sentence, so we also checked each business from a specific answer against page 1 of the *short* search for the same topic and round.
+
+| AI answer engine | Short answers: on page 1 of the short search | Specific answers: on page 1 of the sentence search | Specific answers: on page 1 of the short search |
+|---|---:|---:|---:|
+| Google AI Overview | 66% | 29% | 53% |
+| Perplexity | 45% | 19% | 58% |
+| Claude | 41% | 31% | 55% |
+| ChatGPT | 62% | 34% | 63% |
+
+The fair reading: when someone asks a specific question, about 40–45% of the businesses the AI recommends aren't on page 1 even for the short search on that topic, and the specific answer is mostly a different set of businesses from the short one. Ranking for "cheap car insurance qld" doesn't get a business into the answer for a 30-year-old in Brisbane with a Corolla who wants a low excess.
+
+By topic, share on page 1 of any engine for its own search (all AIs pooled):
+
+| Topic | Short search | Real sentence |
+|---|---:|---:|
+| Phone plans | 41% | 24% |
+| Car insurance | 67% | 33% |
+| Hairdresser | 72% | 47% |
+| Running shoes | 25% | 0% |
+
+Running shoes is a special case: the AIs recommend shoe brands, while search page 1 is mostly retailers and review sites, so few brands rank in either form.
+
 ## The questions
 
 Each topic was asked two ways: a short keyword search and a real sentence with needs and a budget. See [`data/questions.csv`](data/questions.csv).
@@ -109,6 +144,7 @@ No packages needed beyond Python 3.
 - Bing and Brave results were almost identical between rounds 2 and 3. Bing showed no Copilot answer in rounds 2–3.
 - Bing and Brave used the connection's location (Australia), not a Brisbane setting.
 - Search engines don't fully agree with each other either: only 39% of the sites in Google's top 10 were also in Bing's top 10. That's why "any of the three" is used as the visibility test.
+- The short-search check for specific answers (section 7 of `score.py`) matches websites to organic results and business names to map-pack names automatically. On the short questions it agrees with the hand-checked `on_any_p1` column for 291 of 294 businesses.
 - Bing and Brave sometimes showed their own AI answer box. These were noted in `observations.csv` but not scored.
 
 ## Licence
