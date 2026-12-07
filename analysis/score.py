@@ -71,5 +71,22 @@ def main():
     tp = [x for x in rec if x["is_top_pick"] == "1"]
     print(f"\n5. Top picks not on page 1 of any engine: {sum(1 for x in tp if x['on_any_p1']=='0')} of {len(tp)}")
 
+    runs = sorted({x["round"] for x in rec})
+    if len(runs) > 1:
+        print("\n6. Consistency between runs of the same question")
+        print("   overlap = businesses named in both runs / businesses named in either (averaged over questions and run pairs)")
+        print(f"{'AI':20} {'overlap':>8} {'same top pick':>14}")
+        pairs = [(a, b) for i, a in enumerate(runs) for b in runs[i+1:]]
+        for ai in AIS:
+            names = defaultdict(set); top = {}
+            for x in rec:
+                if x["ai"] == ai:
+                    names[(x["question_id"], x["round"])].add(x["business"])
+                    if x["is_top_pick"] == "1": top[(x["question_id"], x["round"])] = x["business"]
+            qs = sorted({q for q, _ in names})
+            ov = [len(names[(q,a)] & names[(q,b)]) / len(names[(q,a)] | names[(q,b)]) for q in qs for a, b in pairs]
+            same = sum(top.get((q,a)) == top.get((q,b)) for q in qs for a, b in pairs)
+            print(f"{ai:20} {pct(sum(ov), len(ov)):>8} {same:>6} of {len(qs)*len(pairs)}")
+
 if __name__ == "__main__":
     main()

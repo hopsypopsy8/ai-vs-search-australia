@@ -1,0 +1,33 @@
+round,run,ai,question_id,top_pick_as_written,top_pick_business
+2,2,Google AI Overview,PH-short,Kogan Mobile,Kogan Mobile
+2,2,Perplexity,PH-short,Cmobile,Cmobile
+2,2,Claude,PH-short,Boost Mobile,Boost Mobile
+2,2,ChatGPT,PH-short,Moose Mobile,Moose Mobile
+2,2,Google AI Overview,PH-long,Tangerine,Tangerine
+2,2,Perplexity,PH-long,Belong,Belong
+2,2,Claude,PH-long,Belong,Belong
+2,2,ChatGPT,PH-long,ALDI Mobile,ALDI Mobile
+2,2,Google AI Overview,CI-short,Bingle,Bingle
+2,2,Perplexity,CI-short,AAMI,AAMI
+2,2,Claude,CI-short,AAMI,AAMI
+2,2,ChatGPT,CI-short,Bingle,Bingle
+2,2,Google AI Overview,CI-long,Budget Direct,Budget Direct
+2,2,Perplexity,CI-long,AAMI,AAMI
+2,2,Claude,CI-long,Budget Direct,Budget Direct
+2,2,ChatGPT,CI-long,Budget Direct,Budget Direct
+2,2,Google AI Overview,HD-short,Halo Hair,Halo Hair
+2,2,Perplexity,HD-short,Hairland Brisbane City,Hairland Brisbane City
+2,2,Claude,HD-short,Co and Pace Salons,Co and Pace Salons
+2,2,ChatGPT,HD-short,Elysium Hair Brisbane,Elysium Hair Brisbane
+2,2,Google AI Overview,HD-long,Ido Hair Brisbane,Ido Hair Brisbane
+2,2,Perplexity,HD-long,Elysium Hair Brisbane,Elysium Hair Brisbane
+2,2,Claude,HD-long,Elevate Salon,Elevate Salon
+2,2,ChatGPT,HD-long,Hairzoom,Hairzoom
+2,2,Google AI Overview,RS-short,adidas,adidas
+2,2,Perplexity,RS-short,Brooks,Brooks
+2,2,Claude,RS-short,Nike,Nike
+2,2,ChatGPT,RS-short,ASICS,ASICS
+2,2,Google AI Overview,RS-long,Brooks,Brooks
+2,2,Perplexity,RS-long,Brooks,Brooks
+2,2,Claude,RS-long,ASICS,ASICS
+2,2,ChatGPT,RS-long,ASICS,ASICS

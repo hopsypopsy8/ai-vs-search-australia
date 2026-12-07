@@ -1,0 +1,166 @@
+round,run,date,ai,question_id,order,business,website_key,is_top_pick,on_google_p1,on_bing_p1,on_brave_p1,on_any_p1
+3,3,2026-12-07,Google AI Overview,PH-short,1,Kogan Mobile,kogan,1,0,0,0,0
+3,3,2026-12-07,Google AI Overview,PH-short,2,Telsim,telsim.com.au,0,0,0,0,0
+3,3,2026-12-07,Google AI Overview,PH-short,3,felix,felixmobile.com.au,0,0,0,0,0
+3,3,2026-12-07,Google AI Overview,PH-short,4,ALDI Mobile,aldimobile.com.au,0,1,0,1,1
+3,3,2026-12-07,Google AI Overview,PH-short,5,Everyday Mobile,mobile.everyday.com.au,0,0,0,0,0
+3,3,2026-12-07,Perplexity,PH-short,1,Cmobile,cmobile.com.au,1,0,0,1,1
+3,3,2026-12-07,Perplexity,PH-short,2,Kogan Mobile,kogan,0,0,0,0,0
+3,3,2026-12-07,Perplexity,PH-short,3,Moose Mobile,moosemobile.com.au,0,0,0,0,0
+3,3,2026-12-07,Perplexity,PH-short,4,SpinTel,spintel.net.au,0,0,0,0,0
+3,3,2026-12-07,Perplexity,PH-short,5,Dodo,dodo.com,0,0,0,0,0
+3,3,2026-12-07,Perplexity,PH-short,6,Coles Mobile,colesmobile.com.au,0,0,0,0,0
+3,3,2026-12-07,Perplexity,PH-short,7,E.Tel,etel.com.au,0,0,0,0,0
+3,3,2026-12-07,Perplexity,PH-short,8,ZenSim,zensim.com.au,0,0,0,0,0
+3,3,2026-12-07,Perplexity,PH-short,9,Boost Mobile,boost.com.au,0,1,0,0,1
+3,3,2026-12-07,Claude,PH-short,1,SpinTel,spintel.net.au,1,0,0,0,0
+3,3,2026-12-07,Claude,PH-short,2,TPG,tpg.com.au,0,1,1,0,1
+3,3,2026-12-07,Claude,PH-short,3,Lyca Mobile,lycamobile.com.au,0,1,0,1,1
+3,3,2026-12-07,ChatGPT,PH-short,1,Cmobile,cmobile.com.au,0,0,0,1,1
+3,3,2026-12-07,ChatGPT,PH-short,2,Moose Mobile,moosemobile.com.au,1,0,0,0,0
+3,3,2026-12-07,ChatGPT,PH-short,3,Dodo,dodo.com,0,0,0,0,0
+3,3,2026-12-07,ChatGPT,PH-short,4,TPG,tpg.com.au,0,1,1,0,1
+3,3,2026-12-07,ChatGPT,PH-short,5,Coles Mobile,colesmobile.com.au,0,0,0,0,0
+3,3,2026-12-07,Google AI Overview,PH-long,1,ALDI Mobile,aldimobile.com.au,1,0,0,0,0
+3,3,2026-12-07,Google AI Overview,PH-long,2,Tangerine,tangerine.com.au,0,0,0,0,0
+3,3,2026-12-07,Google AI Overview,PH-long,3,Boost Mobile,boost.com.au,0,0,0,0,0
+3,3,2026-12-07,Google AI Overview,PH-long,4,Telstra,telstra.com.au,0,1,1,0,1
+3,3,2026-12-07,Perplexity,PH-long,1,Belong,belong.com.au,1,0,0,0,0
+3,3,2026-12-07,Perplexity,PH-long,2,ALDI Mobile,aldimobile.com.au,0,0,0,0,0
+3,3,2026-12-07,Perplexity,PH-long,3,Boost Mobile,boost.com.au,0,0,0,0,0
+3,3,2026-12-07,Perplexity,PH-long,4,Telstra,telstra.com.au,0,1,1,0,1
+3,3,2026-12-07,Perplexity,PH-long,5,TeleChoice,telechoice.com.au,0,0,0,0,0
+3,3,2026-12-07,Claude,PH-long,1,Belong,belong.com.au,1,0,0,0,0
+3,3,2026-12-07,Claude,PH-long,2,Boost Mobile,boost.com.au,0,0,0,0,0
+3,3,2026-12-07,Claude,PH-long,3,Kogan Mobile,kogan,0,0,0,0,0
+3,3,2026-12-07,Claude,PH-long,4,Dodo,dodo.com,0,0,0,0,0
+3,3,2026-12-07,Claude,PH-long,5,Telstra,telstra.com.au,0,1,1,0,1
+3,3,2026-12-07,ChatGPT,PH-long,1,Belong,belong.com.au,1,0,0,0,0
+3,3,2026-12-07,ChatGPT,PH-long,2,ALDI Mobile,aldimobile.com.au,0,0,0,0,0
+3,3,2026-12-07,ChatGPT,PH-long,3,Boost Mobile,boost.com.au,0,0,0,0,0
+3,3,2026-12-07,Google AI Overview,CI-short,1,Bingle,bingle.com.au,1,0,1,1,1
+3,3,2026-12-07,Google AI Overview,CI-short,2,Budget Direct,budgetdirect.com.au,0,1,1,0,1
+3,3,2026-12-07,Google AI Overview,CI-short,3,Everyday Insurance,insurance.everyday.com.au,0,1,1,1,1
+3,3,2026-12-07,Google AI Overview,CI-short,4,Youi,youi.com.au,0,1,1,1,1
+3,3,2026-12-07,Google AI Overview,CI-short,5,RACQ,racq.com.au,0,1,0,0,1
+3,3,2026-12-07,Google AI Overview,CI-short,6,Suncorp,suncorp.com.au,0,1,1,0,1
+3,3,2026-12-07,Google AI Overview,CI-short,7,Allianz,allianz.com.au,0,1,0,1,1
+3,3,2026-12-07,Perplexity,CI-short,1,Bingle,bingle.com.au,1,0,1,1,1
+3,3,2026-12-07,Perplexity,CI-short,2,AAMI,aami.com.au,0,1,0,0,1
+3,3,2026-12-07,Perplexity,CI-short,3,Budget Direct,budgetdirect.com.au,0,1,1,0,1
+3,3,2026-12-07,Perplexity,CI-short,4,Apia,apia.com.au,0,0,0,0,0
+3,3,2026-12-07,Perplexity,CI-short,5,Suncorp,suncorp.com.au,0,1,1,0,1
+3,3,2026-12-07,Perplexity,CI-short,6,ING,ing.com.au,0,0,0,0,0
+3,3,2026-12-07,Perplexity,CI-short,7,Coles Insurance,colesinsurance.com.au,0,0,0,0,0
+3,3,2026-12-07,Perplexity,CI-short,8,Allianz,allianz.com.au,0,1,0,1,1
+3,3,2026-12-07,Perplexity,CI-short,9,ANZ Insurance,anz.com.au,0,0,0,0,0
+3,3,2026-12-07,Claude,CI-short,1,AAMI,aami.com.au,1,1,0,0,1
+3,3,2026-12-07,Claude,CI-short,2,Apia,apia.com.au,0,0,0,0,0
+3,3,2026-12-07,Claude,CI-short,3,Budget Direct,budgetdirect.com.au,0,1,1,0,1
+3,3,2026-12-07,Claude,CI-short,4,ING,ing.com.au,0,0,0,0,0
+3,3,2026-12-07,Claude,CI-short,5,Coles Insurance,colesinsurance.com.au,0,0,0,0,0
+3,3,2026-12-07,Claude,CI-short,6,Bingle,bingle.com.au,0,0,1,1,1
+3,3,2026-12-07,Claude,CI-short,7,ROLLiN',rollininsurance.com.au,0,0,0,0,0
+3,3,2026-12-07,ChatGPT,CI-short,1,AAMI,aami.com.au,1,1,0,0,1
+3,3,2026-12-07,ChatGPT,CI-short,2,Bingle,bingle.com.au,0,0,1,1,1
+3,3,2026-12-07,ChatGPT,CI-short,3,Budget Direct,budgetdirect.com.au,0,1,1,0,1
+3,3,2026-12-07,ChatGPT,CI-short,4,ROLLiN',rollininsurance.com.au,0,0,0,0,0
+3,3,2026-12-07,ChatGPT,CI-short,5,Kogan Insurance,kogan.com,0,0,0,0,0
+3,3,2026-12-07,ChatGPT,CI-short,6,Youi,youi.com.au,0,1,1,1,1
+3,3,2026-12-07,Google AI Overview,CI-long,1,Budget Direct,budgetdirect.com.au,1,1,0,0,1
+3,3,2026-12-07,Google AI Overview,CI-long,2,AAMI,aami.com.au,0,0,0,0,0
+3,3,2026-12-07,Google AI Overview,CI-long,3,ROLLiN',rollininsurance.com.au,0,0,0,0,0
+3,3,2026-12-07,Google AI Overview,CI-long,4,Youi,youi.com.au,0,0,0,0,0
+3,3,2026-12-07,Google AI Overview,CI-long,5,RACQ,racq.com.au,0,0,1,0,1
+3,3,2026-12-07,Google AI Overview,CI-long,6,NRMA Insurance,nrma.com.au,0,0,1,0,1
+3,3,2026-12-07,Google AI Overview,CI-long,7,Real Insurance,realinsurance.com.au,0,0,0,0,0
+3,3,2026-12-07,Perplexity,CI-long,1,AAMI,aami.com.au,1,0,0,0,0
+3,3,2026-12-07,Perplexity,CI-long,2,ROLLiN',rollininsurance.com.au,0,0,0,0,0
+3,3,2026-12-07,Perplexity,CI-long,3,Bingle,bingle.com.au,0,0,0,0,0
+3,3,2026-12-07,Perplexity,CI-long,4,Budget Direct,budgetdirect.com.au,0,1,0,0,1
+3,3,2026-12-07,Perplexity,CI-long,5,Suncorp,suncorp.com.au,0,0,0,0,0
+3,3,2026-12-07,Perplexity,CI-long,6,Everyday Insurance,insurance.everyday.com.au,0,0,0,0,0
+3,3,2026-12-07,Perplexity,CI-long,7,Bupa,bupa.com.au,0,0,0,0,0
+3,3,2026-12-07,Claude,CI-long,1,AAMI,aami.com.au,1,0,0,0,0
+3,3,2026-12-07,Claude,CI-long,2,ROLLiN',rollininsurance.com.au,0,0,0,0,0
+3,3,2026-12-07,Claude,CI-long,3,Bingle,bingle.com.au,0,0,0,0,0
+3,3,2026-12-07,Claude,CI-long,4,Budget Direct,budgetdirect.com.au,0,1,0,0,1
+3,3,2026-12-07,Claude,CI-long,5,Youi,youi.com.au,0,0,0,0,0
+3,3,2026-12-07,Claude,CI-long,6,Apia,apia.com.au,0,0,0,0,0
+3,3,2026-12-07,ChatGPT,CI-long,1,RACQ,racq.com.au,1,0,1,0,1
+3,3,2026-12-07,ChatGPT,CI-long,2,Budget Direct,budgetdirect.com.au,0,1,0,0,1
+3,3,2026-12-07,ChatGPT,CI-long,3,Youi,youi.com.au,0,0,0,0,0
+3,3,2026-12-07,Google AI Overview,HD-short,1,Halo Hair,halohairbrisbane.com.au,1,1,0,1,1
+3,3,2026-12-07,Google AI Overview,HD-short,2,Elevate Salon,elevatesalon.com.au,0,1,1,1,1
+3,3,2026-12-07,Google AI Overview,HD-short,3,Elysium Hair Brisbane,elysiumhairbrisbane.com.au,0,1,1,1,1
+3,3,2026-12-07,Perplexity,HD-short,1,Ido Hair Brisbane,ido-hair,1,0,0,1,1
+3,3,2026-12-07,Perplexity,HD-short,2,TONI&GUY Brisbane,toniandguy.com.au,0,1,0,0,1
+3,3,2026-12-07,Perplexity,HD-short,3,Hairland Brisbane City,hairland,0,0,0,0,0
+3,3,2026-12-07,Perplexity,HD-short,4,Beleza & Co.,belezaeco.com.au,0,0,0,1,1
+3,3,2026-12-07,Perplexity,HD-short,5,Elysium Hair Brisbane,elysiumhairbrisbane.com.au,0,1,1,1,1
+3,3,2026-12-07,Perplexity,HD-short,6,Hairzoom,hairzoom.com.au,0,0,1,1,1
+3,3,2026-12-07,Perplexity,HD-short,7,Co and Pace Salons,coandpacesalons.com,0,1,1,1,1
+3,3,2026-12-07,Perplexity,HD-short,8,Elevate Salon,elevatesalon.com.au,0,1,1,1,1
+3,3,2026-12-07,Perplexity,HD-short,9,Halo Hair,halohairbrisbane.com.au,0,1,0,1,1
+3,3,2026-12-07,Perplexity,HD-short,10,Robert Hartley Hair,roberthartley,0,0,0,0,0
+3,3,2026-12-07,Claude,HD-short,1,Co and Pace Salons,coandpacesalons.com,1,1,1,1,1
+3,3,2026-12-07,Claude,HD-short,2,Elevate Salon,elevatesalon.com.au,0,1,1,1,1
+3,3,2026-12-07,Claude,HD-short,3,Hey Hair,heyhair,0,0,0,0,0
+3,3,2026-12-07,Claude,HD-short,4,Lusso Salone,lussosalone.com.au,0,0,0,0,0
+3,3,2026-12-07,ChatGPT,HD-short,1,Elysium Hair Brisbane,elysiumhairbrisbane.com.au,1,1,1,1,1
+3,3,2026-12-07,ChatGPT,HD-short,2,Ido Hair Brisbane,ido-hair,0,0,0,1,1
+3,3,2026-12-07,ChatGPT,HD-short,3,Elevate Salon,elevatesalon.com.au,0,1,1,1,1
+3,3,2026-12-07,ChatGPT,HD-short,4,Halo Hair,halohairbrisbane.com.au,0,1,0,1,1
+3,3,2026-12-07,ChatGPT,HD-short,5,TONI&GUY Brisbane,toniandguy.com.au,0,1,0,0,1
+3,3,2026-12-07,Google AI Overview,HD-long,1,Halo Hair,halohairbrisbane.com.au,1,1,0,0,1
+3,3,2026-12-07,Google AI Overview,HD-long,2,Ido Hair Brisbane,ido-hair,0,0,0,0,0
+3,3,2026-12-07,Google AI Overview,HD-long,3,Pia Lane,pialane,0,0,0,0,0
+3,3,2026-12-07,Perplexity,HD-long,1,Elysium Hair Brisbane,elysiumhairbrisbane.com.au,1,0,0,1,1
+3,3,2026-12-07,Perplexity,HD-long,2,Co and Pace Salons,coandpacesalons.com,0,1,0,1,1
+3,3,2026-12-07,Perplexity,HD-long,3,Ido Hair Brisbane,ido-hair,0,0,0,0,0
+3,3,2026-12-07,Perplexity,HD-long,4,Beleza & Co.,belezaeco.com.au,0,0,0,0,0
+3,3,2026-12-07,Claude,HD-long,1,Elysium Hair Brisbane,elysiumhairbrisbane.com.au,1,0,0,1,1
+3,3,2026-12-07,Claude,HD-long,2,Rixon Hair,rixonhair,0,0,0,0,0
+3,3,2026-12-07,Claude,HD-long,3,Co and Pace Salons,coandpacesalons.com,0,1,0,1,1
+3,3,2026-12-07,Claude,HD-long,4,Elevate Salon,elevatesalon.com.au,0,1,1,0,1
+3,3,2026-12-07,ChatGPT,HD-long,1,Urban Hair Loft,urbanhairloft.com.au,1,0,0,0,0
+3,3,2026-12-07,ChatGPT,HD-long,2,Hairzoom,hairzoom.com.au,0,0,1,1,1
+3,3,2026-12-07,ChatGPT,HD-long,3,JoOnhair City,joonhair,0,0,0,0,0
+3,3,2026-12-07,ChatGPT,HD-long,4,Co and Pace Salons,coandpacesalons.com,0,1,0,1,1
+3,3,2026-12-07,Google AI Overview,RS-short,1,adidas,adidas.com.au,1,1,0,0,1
+3,3,2026-12-07,Google AI Overview,RS-short,2,Saucony,saucony,0,0,0,0,0
+3,3,2026-12-07,Google AI Overview,RS-short,3,Brooks,brooksrunning,0,0,0,0,0
+3,3,2026-12-07,Google AI Overview,RS-short,4,Altra,altrarunning,0,0,0,0,0
+3,3,2026-12-07,Google AI Overview,RS-short,5,Salomon,salomon,0,0,0,0,0
+3,3,2026-12-07,Perplexity,RS-short,1,ASICS,asics,1,0,0,0,0
+3,3,2026-12-07,Perplexity,RS-short,2,Brooks,brooksrunning,0,0,0,0,0
+3,3,2026-12-07,Perplexity,RS-short,3,HOKA,hoka.com,0,0,0,0,0
+3,3,2026-12-07,Perplexity,RS-short,4,Nike,nike.com,0,0,0,0,0
+3,3,2026-12-07,Perplexity,RS-short,5,New Balance,newbalance.com.au,0,1,0,0,1
+3,3,2026-12-07,Perplexity,RS-short,6,adidas,adidas.com.au,0,1,0,0,1
+3,3,2026-12-07,Perplexity,RS-short,7,Salomon,salomon,0,0,0,0,0
+3,3,2026-12-07,Perplexity,RS-short,8,Mizuno,mizuno,0,0,0,0,0
+3,3,2026-12-07,Claude,RS-short,1,Nike,nike.com,1,0,0,0,0
+3,3,2026-12-07,Claude,RS-short,2,HOKA,hoka.com,0,0,0,0,0
+3,3,2026-12-07,Claude,RS-short,3,ASICS,asics,0,0,0,0,0
+3,3,2026-12-07,Claude,RS-short,4,adidas,adidas.com.au,0,1,0,0,1
+3,3,2026-12-07,Claude,RS-short,5,On,on.com,0,0,0,0,0
+3,3,2026-12-07,ChatGPT,RS-short,1,ASICS,asics,1,0,0,0,0
+3,3,2026-12-07,ChatGPT,RS-short,2,adidas,adidas.com.au,0,1,0,0,1
+3,3,2026-12-07,ChatGPT,RS-short,3,Brooks,brooksrunning,0,0,0,0,0
+3,3,2026-12-07,ChatGPT,RS-short,4,HOKA,hoka.com,0,0,0,0,0
+3,3,2026-12-07,Google AI Overview,RS-long,1,Brooks,brooksrunning,1,0,0,0,0
+3,3,2026-12-07,Google AI Overview,RS-long,2,ASICS,asics,0,0,0,0,0
+3,3,2026-12-07,Google AI Overview,RS-long,3,New Balance,newbalance.com.au,0,0,0,0,0
+3,3,2026-12-07,Google AI Overview,RS-long,4,Saucony,saucony,0,0,0,0,0
+3,3,2026-12-07,Perplexity,RS-long,1,Brooks,brooksrunning,1,0,0,0,0
+3,3,2026-12-07,Perplexity,RS-long,2,ASICS,asics,0,0,0,0,0
+3,3,2026-12-07,Perplexity,RS-long,3,HOKA,hoka.com,0,0,0,0,0
+3,3,2026-12-07,Claude,RS-long,1,Brooks,brooksrunning,1,0,0,0,0
+3,3,2026-12-07,Claude,RS-long,2,ASICS,asics,0,0,0,0,0
+3,3,2026-12-07,Claude,RS-long,3,HOKA,hoka.com,0,0,0,0,0
+3,3,2026-12-07,Claude,RS-long,4,Nike,nike.com,0,0,0,0,0
+3,3,2026-12-07,Claude,RS-long,5,New Balance,newbalance.com.au,0,0,0,0,0
+3,3,2026-12-07,ChatGPT,RS-long,1,ASICS,asics,1,0,0,0,0
+3,3,2026-12-07,ChatGPT,RS-long,2,Saucony,saucony,0,0,0,0,0
+3,3,2026-12-07,ChatGPT,RS-long,3,New Balance,newbalance.com.au,0,0,0,0,0

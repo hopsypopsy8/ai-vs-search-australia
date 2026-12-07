@@ -1,0 +1,188 @@
+round,run,date,ai,question_id,source_domain,in_google_top10,in_bing_top10,in_brave_top10,in_any_top10
+3,3,2026-12-07,Google AI Overview,PH-short,canstar.com.au,1,0,1,1
+3,3,2026-12-07,Google AI Overview,PH-short,aldimobile.com.au,1,0,1,1
+3,3,2026-12-07,Google AI Overview,PH-short,everyday.com.au,0,0,0,0
+3,3,2026-12-07,Google AI Overview,PH-short,koganmobile.com.au,0,0,0,0
+3,3,2026-12-07,Google AI Overview,PH-short,finder.com.au,1,1,1,1
+3,3,2026-12-07,Google AI Overview,PH-short,lycamobile.com.au,1,0,1,1
+3,3,2026-12-07,Google AI Overview,PH-short,youtube.com,0,0,0,0
+3,3,2026-12-07,Perplexity,PH-short,cmobile.com.au,0,0,1,1
+3,3,2026-12-07,Perplexity,PH-short,finder.com.au,1,1,1,1
+3,3,2026-12-07,Perplexity,PH-short,whistleout.com.au,0,1,1,1
+3,3,2026-12-07,Perplexity,PH-short,nine.com.au,0,0,0,0
+3,3,2026-12-07,Perplexity,PH-short,canstarblue.com.au,0,0,0,0
+3,3,2026-12-07,Perplexity,PH-short,pcmag.com,0,1,0,1
+3,3,2026-12-07,Perplexity,PH-short,bestphoneplans.net,0,0,0,0
+3,3,2026-12-07,Perplexity,PH-short,textnow.com,0,0,0,0
+3,3,2026-12-07,Claude,PH-short,whistleout.com.au,0,1,1,1
+3,3,2026-12-07,Claude,PH-short,tomsguide.com,0,0,0,0
+3,3,2026-12-07,Claude,PH-short,finder.com.au,1,1,1,1
+3,3,2026-12-07,ChatGPT,PH-short,finder.com.au,1,1,1,1
+3,3,2026-12-07,ChatGPT,PH-short,canstar.com.au,1,0,1,1
+3,3,2026-12-07,Google AI Overview,PH-long,tangerine.com.au,0,0,0,0
+3,3,2026-12-07,Google AI Overview,PH-long,aldimobile.com.au,0,0,0,0
+3,3,2026-12-07,Google AI Overview,PH-long,whistleout.com.au,1,1,1,1
+3,3,2026-12-07,Google AI Overview,PH-long,reddit.com,1,0,0,1
+3,3,2026-12-07,Google AI Overview,PH-long,tomsguide.com,0,0,0,0
+3,3,2026-12-07,Google AI Overview,PH-long,bankmate.app,0,0,0,0
+3,3,2026-12-07,Google AI Overview,PH-long,finder.com.au,1,1,1,1
+3,3,2026-12-07,Perplexity,PH-long,bankmate.app,0,0,0,0
+3,3,2026-12-07,Perplexity,PH-long,austele.com,0,0,0,0
+3,3,2026-12-07,Perplexity,PH-long,mobileconnect.com.au,0,0,0,0
+3,3,2026-12-07,Perplexity,PH-long,canstar.com.au,1,0,1,1
+3,3,2026-12-07,Perplexity,PH-long,telstra.com.au,1,1,0,1
+3,3,2026-12-07,Perplexity,PH-long,tomsguide.com,0,0,0,0
+3,3,2026-12-07,Claude,PH-long,whistleout.com.au,1,1,1,1
+3,3,2026-12-07,Claude,PH-long,finder.com.au,1,1,1,1
+3,3,2026-12-07,Claude,PH-long,belong.com.au,0,0,0,0
+3,3,2026-12-07,Claude,PH-long,billhero.com.au,0,1,0,1
+3,3,2026-12-07,Claude,PH-long,studyau.au,0,0,0,0
+3,3,2026-12-07,ChatGPT,PH-long,belong.com.au,0,0,0,0
+3,3,2026-12-07,Google AI Overview,CI-short,comparethemarket.com.au,1,1,1,1
+3,3,2026-12-07,Google AI Overview,CI-short,bingle.com.au,0,1,1,1
+3,3,2026-12-07,Google AI Overview,CI-short,budgetdirect.com.au,1,1,0,1
+3,3,2026-12-07,Google AI Overview,CI-short,everyday.com.au,1,1,1,1
+3,3,2026-12-07,Google AI Overview,CI-short,youi.com.au,1,1,1,1
+3,3,2026-12-07,Google AI Overview,CI-short,racq.com.au,1,0,0,1
+3,3,2026-12-07,Google AI Overview,CI-short,suncorp.com.au,1,1,0,1
+3,3,2026-12-07,Google AI Overview,CI-short,canstar.com.au,1,1,1,1
+3,3,2026-12-07,Google AI Overview,CI-short,youtube.com,0,0,0,0
+3,3,2026-12-07,Google AI Overview,CI-short,allianz.com.au,1,0,1,1
+3,3,2026-12-07,Perplexity,CI-short,choice.com.au,0,0,0,0
+3,3,2026-12-07,Perplexity,CI-short,finder.com.au,0,0,1,1
+3,3,2026-12-07,Perplexity,CI-short,budgetdirect.com.au,1,1,0,1
+3,3,2026-12-07,Perplexity,CI-short,canstar.com.au,1,1,1,1
+3,3,2026-12-07,Perplexity,CI-short,allianz.com.au,1,0,1,1
+3,3,2026-12-07,Perplexity,CI-short,qld.gov.au,0,0,0,0
+3,3,2026-12-07,Perplexity,CI-short,bingle.com.au,0,1,1,1
+3,3,2026-12-07,Perplexity,CI-short,youi.com.au,1,1,1,1
+3,3,2026-12-07,Claude,CI-short,choice.com.au,0,0,0,0
+3,3,2026-12-07,Claude,CI-short,finder.com.au,0,0,1,1
+3,3,2026-12-07,Claude,CI-short,iselect.com.au,0,1,1,1
+3,3,2026-12-07,Claude,CI-short,canstar.com.au,1,1,1,1
+3,3,2026-12-07,ChatGPT,CI-short,choice.com.au,0,0,0,0
+3,3,2026-12-07,ChatGPT,CI-short,finder.com.au,0,0,1,1
+3,3,2026-12-07,ChatGPT,CI-short,canstar.com.au,1,1,1,1
+3,3,2026-12-07,Google AI Overview,CI-long,rollininsurance.com.au,0,0,0,0
+3,3,2026-12-07,Google AI Overview,CI-long,canstar.com.au,1,1,0,1
+3,3,2026-12-07,Google AI Overview,CI-long,budgetdirect.com.au,1,0,0,1
+3,3,2026-12-07,Google AI Overview,CI-long,racq.com.au,0,1,0,1
+3,3,2026-12-07,Google AI Overview,CI-long,moneysmart.gov.au,1,0,0,1
+3,3,2026-12-07,Google AI Overview,CI-long,realinsurance.com.au,0,0,0,0
+3,3,2026-12-07,Google AI Overview,CI-long,finder.com.au,1,0,1,1
+3,3,2026-12-07,Google AI Overview,CI-long,comparethemarket.com.au,1,0,0,1
+3,3,2026-12-07,Google AI Overview,CI-long,mozo.com.au,0,0,1,1
+3,3,2026-12-07,Google AI Overview,CI-long,facebook.com,0,0,0,0
+3,3,2026-12-07,Google AI Overview,CI-long,whirlpool.net.au,0,0,0,0
+3,3,2026-12-07,Google AI Overview,CI-long,iselect.com.au,1,0,0,1
+3,3,2026-12-07,Google AI Overview,CI-long,suncorp.com.au,0,0,0,0
+3,3,2026-12-07,Google AI Overview,CI-long,nrma.com.au,0,1,0,1
+3,3,2026-12-07,Perplexity,CI-long,choice.com.au,1,0,1,1
+3,3,2026-12-07,Perplexity,CI-long,canstar.com.au,1,1,0,1
+3,3,2026-12-07,Perplexity,CI-long,finder.com.au,1,0,1,1
+3,3,2026-12-07,Perplexity,CI-long,shopback.com.au,0,0,1,1
+3,3,2026-12-07,Perplexity,CI-long,moneysmart.gov.au,1,0,0,1
+3,3,2026-12-07,Perplexity,CI-long,everyday.com.au,0,0,0,0
+3,3,2026-12-07,Claude,CI-long,choice.com.au,1,0,1,1
+3,3,2026-12-07,Claude,CI-long,canstar.com.au,1,1,0,1
+3,3,2026-12-07,Claude,CI-long,finder.com.au,1,0,1,1
+3,3,2026-12-07,Claude,CI-long,iselect.com.au,1,0,0,1
+3,3,2026-12-07,Claude,CI-long,comparethemarket.com.au,1,0,0,1
+3,3,2026-12-07,ChatGPT,CI-long,racq.com.au,0,1,0,1
+3,3,2026-12-07,ChatGPT,CI-long,budgetdirect.com.au,1,0,0,1
+3,3,2026-12-07,ChatGPT,CI-long,youi.com.au,0,0,0,0
+3,3,2026-12-07,ChatGPT,CI-long,finder.com.au,1,0,1,1
+3,3,2026-12-07,ChatGPT,CI-long,canstar.com.au,1,1,0,1
+3,3,2026-12-07,Google AI Overview,HD-short,elysiumhairbrisbane.com.au,1,1,0,1
+3,3,2026-12-07,Google AI Overview,HD-short,elevatesalon.com.au,1,1,1,1
+3,3,2026-12-07,Perplexity,HD-short,starworks.com.au,0,1,0,1
+3,3,2026-12-07,Perplexity,HD-short,vercel.app,0,0,0,0
+3,3,2026-12-07,Perplexity,HD-short,localsearch.com.au,0,1,1,1
+3,3,2026-12-07,Perplexity,HD-short,coandpacesalons.com,1,1,1,1
+3,3,2026-12-07,Perplexity,HD-short,fresha.com,0,0,0,0
+3,3,2026-12-07,Perplexity,HD-short,elevatesalon.com.au,1,1,1,1
+3,3,2026-12-07,Perplexity,HD-short,stylemagazines.com.au,0,1,1,1
+3,3,2026-12-07,Perplexity,HD-short,elysiumhairbrisbane.com.au,1,1,0,1
+3,3,2026-12-07,Perplexity,HD-short,lalahairstudio.com,0,0,0,0
+3,3,2026-12-07,Perplexity,HD-short,hairbythecollective.com.au,0,0,0,0
+3,3,2026-12-07,Perplexity,HD-short,instagram.com,0,0,0,0
+3,3,2026-12-07,Perplexity,HD-short,hairzoom.com.au,0,1,1,1
+3,3,2026-12-07,Perplexity,HD-short,facebook.com,0,0,0,0
+3,3,2026-12-07,Perplexity,HD-short,belezaeco.com.au,0,0,1,1
+3,3,2026-12-07,Perplexity,HD-short,toniandguy.com.au,1,0,0,1
+3,3,2026-12-07,Claude,HD-short,russh.com,0,0,0,0
+3,3,2026-12-07,Claude,HD-short,stylemagazines.com.au,0,1,1,1
+3,3,2026-12-07,Claude,HD-short,sitchu.com.au,0,0,0,0
+3,3,2026-12-07,Claude,HD-short,airtasker.com,0,0,1,1
+3,3,2026-12-07,Google AI Overview,HD-long,halohairbrisbane.com.au,0,0,0,0
+3,3,2026-12-07,Google AI Overview,HD-long,facebook.com,1,0,0,1
+3,3,2026-12-07,Google AI Overview,HD-long,russh.com,1,0,0,1
+3,3,2026-12-07,Google AI Overview,HD-long,groupon.com.au,1,0,0,1
+3,3,2026-12-07,Perplexity,HD-long,elysiumhairbrisbane.com.au,0,0,1,1
+3,3,2026-12-07,Perplexity,HD-long,coandpacesalons.com,1,0,1,1
+3,3,2026-12-07,Perplexity,HD-long,facebook.com,1,0,0,1
+3,3,2026-12-07,Perplexity,HD-long,belezaeco.com.au,0,0,0,0
+3,3,2026-12-07,Perplexity,HD-long,toniandguy.com.au,0,1,0,1
+3,3,2026-12-07,Perplexity,HD-long,instagram.com,0,0,0,0
+3,3,2026-12-07,Perplexity,HD-long,lalahairstudio.com,0,0,0,0
+3,3,2026-12-07,Perplexity,HD-long,hairbythecollective.com.au,0,0,0,0
+3,3,2026-12-07,Perplexity,HD-long,lussosalone.com.au,0,0,0,0
+3,3,2026-12-07,Claude,HD-long,sitchu.com.au,0,0,0,0
+3,3,2026-12-07,Claude,HD-long,stylemagazines.com.au,0,0,0,0
+3,3,2026-12-07,Claude,HD-long,fashionjournal.com.au,0,0,0,0
+3,3,2026-12-07,Claude,HD-long,bookwell.com.au,0,0,1,1
+3,3,2026-12-07,ChatGPT,HD-long,urbanhairloft.com.au,0,0,0,0
+3,3,2026-12-07,ChatGPT,HD-long,hairzoom.com.au,0,1,1,1
+3,3,2026-12-07,ChatGPT,HD-long,coandpacesalons.com,1,0,1,1
+3,3,2026-12-07,ChatGPT,HD-long,starworks.com.au,0,0,1,1
+3,3,2026-12-07,Google AI Overview,RS-short,runrepeat.com,1,0,0,1
+3,3,2026-12-07,Google AI Overview,RS-short,adidas.com.au,1,0,0,1
+3,3,2026-12-07,Google AI Overview,RS-short,saucony.com.au,0,0,0,0
+3,3,2026-12-07,Google AI Overview,RS-short,rebelsport.com.au,0,1,1,1
+3,3,2026-12-07,Google AI Overview,RS-short,runhavoc.com.au,0,0,1,1
+3,3,2026-12-07,Perplexity,RS-short,bestaussiewear.com,0,0,0,0
+3,3,2026-12-07,Perplexity,RS-short,therunningkit.com,0,0,0,0
+3,3,2026-12-07,Perplexity,RS-short,pedestrian.tv,0,1,1,1
+3,3,2026-12-07,Perplexity,RS-short,manofmany.com,0,0,0,0
+3,3,2026-12-07,Perplexity,RS-short,runningwarehouse.com.au,1,1,1,1
+3,3,2026-12-07,Perplexity,RS-short,shopback.com.au,0,0,1,1
+3,3,2026-12-07,Perplexity,RS-short,nestpath.com.au,0,0,0,0
+3,3,2026-12-07,Perplexity,RS-short,7news.com.au,0,1,0,1
+3,3,2026-12-07,Perplexity,RS-short,rebelsport.com.au,0,1,1,1
+3,3,2026-12-07,Claude,RS-short,pedestrian.tv,0,1,1,1
+3,3,2026-12-07,Claude,RS-short,inkl.com,0,0,0,0
+3,3,2026-12-07,Claude,RS-short,asics.com,0,0,0,0
+3,3,2026-12-07,Claude,RS-short,shopback.com.au,0,0,1,1
+3,3,2026-12-07,Claude,RS-short,tomsguide.com,0,0,0,0
+3,3,2026-12-07,ChatGPT,RS-short,runrepeat.com,1,0,0,1
+3,3,2026-12-07,Google AI Overview,RS-long,modpodpodiatry.com.au,1,1,0,1
+3,3,2026-12-07,Google AI Overview,RS-long,theathletesfoot.com.au,0,1,0,1
+3,3,2026-12-07,Google AI Overview,RS-long,wildfiresports.com.au,0,0,0,0
+3,3,2026-12-07,Google AI Overview,RS-long,brooksrunning.com.au,0,0,0,0
+3,3,2026-12-07,Google AI Overview,RS-long,jimkiddsports.com.au,0,0,0,0
+3,3,2026-12-07,Google AI Overview,RS-long,rebelsport.com.au,0,0,0,0
+3,3,2026-12-07,Google AI Overview,RS-long,runstopshop.com.au,0,0,1,1
+3,3,2026-12-07,Google AI Overview,RS-long,newbalance.com.au,0,0,0,0
+3,3,2026-12-07,Google AI Overview,RS-long,runningwarehouse.com.au,0,1,1,1
+3,3,2026-12-07,Google AI Overview,RS-long,saucony.com.au,0,0,0,0
+3,3,2026-12-07,Google AI Overview,RS-long,myfamilypodiatry.com.au,1,0,0,1
+3,3,2026-12-07,Google AI Overview,RS-long,facebook.com,0,0,0,0
+3,3,2026-12-07,Google AI Overview,RS-long,pivotalmotioneducation.physio,1,0,0,1
+3,3,2026-12-07,Perplexity,RS-long,pivotalmotioneducation.physio,1,0,0,1
+3,3,2026-12-07,Perplexity,RS-long,therunningkit.com,0,0,0,0
+3,3,2026-12-07,Perplexity,RS-long,therunningcompany.com.au,0,0,0,0
+3,3,2026-12-07,Perplexity,RS-long,modpodpodiatry.com.au,1,1,0,1
+3,3,2026-12-07,Perplexity,RS-long,rebelsport.com.au,0,0,0,0
+3,3,2026-12-07,Perplexity,RS-long,rtings.com,0,0,1,1
+3,3,2026-12-07,Perplexity,RS-long,runningwarehouse.com.au,0,1,1,1
+3,3,2026-12-07,Perplexity,RS-long,bestaussiewear.com,0,0,0,0
+3,3,2026-12-07,Perplexity,RS-long,runnersworldonline.com.au,1,0,0,1
+3,3,2026-12-07,Perplexity,RS-long,menshealth.com.au,0,0,0,0
+3,3,2026-12-07,Perplexity,RS-long,nine.com.au,0,0,0,0
+3,3,2026-12-07,Perplexity,RS-long,rundna.com.au,0,0,0,0
+3,3,2026-12-07,Claude,RS-long,runnersworldonline.com.au,1,0,0,1
+3,3,2026-12-07,Claude,RS-long,asics.com,0,0,0,0
+3,3,2026-12-07,Claude,RS-long,menshealth.com.au,0,0,0,0
+3,3,2026-12-07,Claude,RS-long,puma.com,0,0,0,0
+3,3,2026-12-07,ChatGPT,RS-long,rtings.com,0,0,1,1
+3,3,2026-12-07,ChatGPT,RS-long,modpodpodiatry.com.au,1,1,0,1

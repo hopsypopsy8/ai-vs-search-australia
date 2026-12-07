@@ -1,0 +1,33 @@
+round,run,ai,question_id,top_pick_as_written,top_pick_business
+3,3,Google AI Overview,PH-short,Kogan Mobile,Kogan Mobile
+3,3,Perplexity,PH-short,Cmobile,Cmobile
+3,3,Claude,PH-short,SpinTel,SpinTel
+3,3,ChatGPT,PH-short,Moose Mobile,Moose Mobile
+3,3,Google AI Overview,PH-long,ALDI Mobile,ALDI Mobile
+3,3,Perplexity,PH-long,Belong,Belong
+3,3,Claude,PH-long,Belong,Belong
+3,3,ChatGPT,PH-long,Belong,Belong
+3,3,Google AI Overview,CI-short,Bingle,Bingle
+3,3,Perplexity,CI-short,Bingle,Bingle
+3,3,Claude,CI-short,AAMI,AAMI
+3,3,ChatGPT,CI-short,AAMI,AAMI
+3,3,Google AI Overview,CI-long,Budget Direct,Budget Direct
+3,3,Perplexity,CI-long,AAMI,AAMI
+3,3,Claude,CI-long,AAMI,AAMI
+3,3,ChatGPT,CI-long,RACQ,RACQ
+3,3,Google AI Overview,HD-short,Halo Hair,Halo Hair
+3,3,Perplexity,HD-short,Ido Hair Brisbane,Ido Hair Brisbane
+3,3,Claude,HD-short,Co and Pace Salons,Co and Pace Salons
+3,3,ChatGPT,HD-short,Elysium Hair Brisbane,Elysium Hair Brisbane
+3,3,Google AI Overview,HD-long,Halo Hair,Halo Hair
+3,3,Perplexity,HD-long,Elysium Hair Brisbane,Elysium Hair Brisbane
+3,3,Claude,HD-long,Elysium Hair Brisbane,Elysium Hair Brisbane
+3,3,ChatGPT,HD-long,Urban Hair Loft,Urban Hair Loft
+3,3,Google AI Overview,RS-short,adidas,adidas
+3,3,Perplexity,RS-short,ASICS,ASICS
+3,3,Claude,RS-short,Nike,Nike
+3,3,ChatGPT,RS-short,ASICS,ASICS
+3,3,Google AI Overview,RS-long,Brooks,Brooks
+3,3,Perplexity,RS-long,Brooks,Brooks
+3,3,Claude,RS-long,Brooks,Brooks
+3,3,ChatGPT,RS-long,ASICS,ASICS

@@ -1,0 +1,138 @@
+{
+ "PH-short": {
+  "org": [
+   "canstar.com.au",
+   "finder.com.au",
+   "aldimobile.com.au",
+   "whistleout.com.au",
+   "cmobile.com.au",
+   "lycamobile.com.au",
+   "finder.com.au",
+   "whistleout.com.au",
+   "reviews.org",
+   "gadgetguy.com.au"
+  ],
+  "map": [],
+  "ai": false
+ },
+ "PH-long": {
+  "org": [
+   "finder.com.au",
+   "whistleout.com.au",
+   "finder.com.au",
+   "getprice.com.au",
+   "finder.com.au",
+   "shopback.com.au",
+   "canstar.com.au",
+   "selectra.com.au",
+   "mozo.com.au",
+   "reviews.org"
+  ],
+  "map": [],
+  "ai": true
+ },
+ "CI-short": {
+  "org": [
+   "comparethemarket.com.au",
+   "iselect.com.au",
+   "finder.com.au",
+   "canstar.com.au",
+   "bingle.com.au",
+   "ctpinsurance.com.au",
+   "realinsurance.com.au",
+   "allianz.com.au",
+   "youi.com.au",
+   "insurance.everyday.com.au"
+  ],
+  "map": [],
+  "ai": true
+ },
+ "CI-long": {
+  "org": [
+   "finder.com.au",
+   "shopback.com.au",
+   "choice.com.au",
+   "nationalcover.com.au",
+   "finder.com.au",
+   "finder.com.au",
+   "thecostofliving.com.au",
+   "shopback.com.au",
+   "nationalcover.com.au",
+   "mozo.com.au"
+  ],
+  "map": [],
+  "ai": true
+ },
+ "HD-short": {
+  "org": [
+   "elevatesalon.com.au",
+   "stylemagazines.com.au",
+   "coandpacesalons.com",
+   "localsearch.com.au",
+   "hairzoom.com.au",
+   "belezaeco.com.au",
+   "yellowpages.com.au",
+   "airtasker.com",
+   "aussieweb.com.au",
+   "halohairbrisbane.com.au"
+  ],
+  "map": [
+   "Ido hair brisbane (korean hair salon)",
+   "Elysium Hair Brisbane",
+   "On u hair"
+  ],
+  "ai": false
+ },
+ "HD-long": {
+  "org": [
+   "bookwell.com.au",
+   "bestinbrisbane.co",
+   "hairzoom.com.au",
+   "starworks.com.au",
+   "airtasker.com",
+   "coandpacesalons.com",
+   "fresha.com",
+   "fresha.com",
+   "elysiumhairbrisbane.com.au",
+   "wordofmouth.com.au"
+  ],
+  "map": [
+   "Elysium Hair Brisbane",
+   "Tsiknaris Hair",
+   "Epic Hair Designs"
+  ],
+  "ai": true
+ },
+ "RS-short": {
+  "org": [
+   "runstopshop.com.au",
+   "pedestrian.tv",
+   "shopback.com.au",
+   "runstopshop.com.au",
+   "runningwarehouse.com.au",
+   "theathletesfoot.com.au",
+   "rebelsport.com.au",
+   "modpodpodiatry.com.au",
+   "runhavoc.com.au",
+   "productnation.co"
+  ],
+  "map": [],
+  "ai": true
+ },
+ "RS-long": {
+  "org": [
+   "runstopshop.com.au",
+   "sportcoaching.com.au",
+   "runstopshop.com.au",
+   "runstopshop.com.au",
+   "runningwarehouse.com.au",
+   "rtings.com",
+   "everti.com.au",
+   "sportcoaching.com.au",
+   "runstopshop.com.au",
+   "runstopshop.com.au"
+  ],
+  "map": [],
+  "ai": true
+ }
+}

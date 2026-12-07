@@ -1,0 +1,295 @@
+{
+ "PH-short": {
+  "aio": [
+   "Kogan Mobile",
+   "Telsim",
+   "felix",
+   "ALDI Mobile",
+   "Everyday Mobile"
+  ],
+  "pplx": [
+   "Cmobile",
+   "Kogan Mobile",
+   "Moose Mobile",
+   "SpinTel",
+   "Dodo",
+   "Coles Mobile",
+   "E.Tel",
+   "ZenSim",
+   "Boost Mobile"
+  ],
+  "claude": [
+   "SpinTel",
+   "TPG",
+   "Lyca Mobile"
+  ],
+  "chatgpt": [
+   "Cmobile",
+   "Moose Mobile",
+   "Dodo",
+   "TPG",
+   "Coles Mobile"
+  ],
+  "top": {
+   "aio": "Kogan Mobile",
+   "pplx": "Cmobile",
+   "claude": "SpinTel",
+   "chatgpt": "Moose Mobile"
+  }
+ },
+ "PH-long": {
+  "aio": [
+   "ALDI Mobile",
+   "Tangerine",
+   "Boost Mobile",
+   "Telstra"
+  ],
+  "pplx": [
+   "Belong",
+   "ALDI Mobile",
+   "Boost Mobile",
+   "Telstra",
+   "TeleChoice"
+  ],
+  "claude": [
+   "Belong",
+   "Boost Mobile",
+   "Kogan Mobile",
+   "Dodo",
+   "Telstra"
+  ],
+  "chatgpt": [
+   "Belong",
+   "ALDI Mobile",
+   "Boost Mobile"
+  ],
+  "top": {
+   "aio": "ALDI Mobile",
+   "pplx": "Belong",
+   "claude": "Belong",
+   "chatgpt": "Belong"
+  }
+ },
+ "CI-short": {
+  "aio": [
+   "Bingle",
+   "Budget Direct",
+   "Everyday Insurance",
+   "Youi",
+   "RACQ",
+   "Suncorp",
+   "Allianz"
+  ],
+  "pplx": [
+   "Bingle",
+   "AAMI",
+   "Budget Direct",
+   "Apia",
+   "Suncorp",
+   "ING",
+   "Coles Insurance",
+   "Allianz",
+   "ANZ Insurance"
+  ],
+  "claude": [
+   "AAMI",
+   "Apia",
+   "Budget Direct",
+   "ING",
+   "Coles Insurance",
+   "Bingle",
+   "ROLLiN'"
+  ],
+  "chatgpt": [
+   "AAMI",
+   "Bingle",
+   "Budget Direct",
+   "ROLLiN'",
+   "Kogan Insurance",
+   "Youi"
+  ],
+  "top": {
+   "aio": "Bingle",
+   "pplx": "Bingle",
+   "claude": "AAMI",
+   "chatgpt": "AAMI"
+  }
+ },
+ "CI-long": {
+  "aio": [
+   "Budget Direct",
+   "AAMI",
+   "ROLLiN'",
+   "Youi",
+   "RACQ",
+   "NRMA Insurance",
+   "Real Insurance"
+  ],
+  "pplx": [
+   "AAMI",
+   "ROLLiN'",
+   "Bingle",
+   "Budget Direct",
+   "Suncorp",
+   "Everyday Insurance",
+   "Bupa"
+  ],
+  "claude": [
+   "AAMI",
+   "ROLLiN'",
+   "Bingle",
+   "Budget Direct",
+   "Youi",
+   "Apia"
+  ],
+  "chatgpt": [
+   "RACQ",
+   "Budget Direct",
+   "Youi"
+  ],
+  "top": {
+   "aio": "Budget Direct",
+   "pplx": "AAMI",
+   "claude": "AAMI",
+   "chatgpt": "RACQ"
+  }
+ },
+ "HD-short": {
+  "aio": [
+   "Halo Hair",
+   "Elevate Salon",
+   "Elysium Hair Brisbane"
+  ],
+  "pplx": [
+   "Ido Hair Brisbane",
+   "TONI&GUY Brisbane",
+   "Hairland Brisbane City",
+   "Beleza & Co.",
+   "Elysium Hair Brisbane",
+   "Hairzoom",
+   "Co and Pace Salons",
+   "Elevate Salon",
+   "Halo Hair",
+   "Robert Hartley Hair"
+  ],
+  "claude": [
+   "Co and Pace Salons",
+   "Elevate Salon",
+   "Hey Hair",
+   "Lusso Salone"
+  ],
+  "chatgpt": [
+   "Elysium Hair Brisbane",
+   "Ido Hair Brisbane",
+   "Elevate Salon",
+   "Halo Hair",
+   "TONI&GUY Brisbane"
+  ],
+  "top": {
+   "aio": "Halo Hair",
+   "pplx": "Ido Hair Brisbane",
+   "claude": "Co and Pace Salons",
+   "chatgpt": "Elysium Hair Brisbane"
+  }
+ },
+ "HD-long": {
+  "aio": [
+   "Halo Hair",
+   "Ido Hair Brisbane",
+   "Pia Lane"
+  ],
+  "pplx": [
+   "Elysium Hair Brisbane",
+   "Co and Pace Salons",
+   "Ido Hair Brisbane",
+   "Beleza & Co."
+  ],
+  "claude": [
+   "Elysium Hair Brisbane",
+   "Rixon Hair",
+   "Co and Pace Salons",
+   "Elevate Salon"
+  ],
+  "chatgpt": [
+   "Urban Hair Loft",
+   "Hairzoom",
+   "JoOnhair City",
+   "Co and Pace Salons"
+  ],
+  "top": {
+   "aio": "Halo Hair",
+   "pplx": "Elysium Hair Brisbane",
+   "claude": "Elysium Hair Brisbane",
+   "chatgpt": "Urban Hair Loft"
+  }
+ },
+ "RS-short": {
+  "aio": [
+   "adidas",
+   "Saucony",
+   "Brooks",
+   "Altra",
+   "Salomon"
+  ],
+  "pplx": [
+   "ASICS",
+   "Brooks",
+   "HOKA",
+   "Nike",
+   "New Balance",
+   "adidas",
+   "Salomon",
+   "Mizuno"
+  ],
+  "claude": [
+   "Nike",
+   "HOKA",
+   "ASICS",
+   "adidas",
+   "On"
+  ],
+  "chatgpt": [
+   "ASICS",
+   "adidas",
+   "Brooks",
+   "HOKA"
+  ],
+  "top": {
+   "aio": "adidas",
+   "pplx": "ASICS",
+   "claude": "Nike",
+   "chatgpt": "ASICS"
+  }
+ },
+ "RS-long": {
+  "aio": [
+   "Brooks",
+   "ASICS",
+   "New Balance",
+   "Saucony"
+  ],
+  "pplx": [
+   "Brooks",
+   "ASICS",
+   "HOKA"
+  ],
+  "claude": [
+   "Brooks",
+   "ASICS",
+   "HOKA",
+   "Nike",
+   "New Balance"
+  ],
+  "chatgpt": [
+   "ASICS",
+   "Saucony",
+   "New Balance"
+  ],
+  "top": {
+   "aio": "Brooks",
+   "pplx": "Brooks",
+   "claude": "Brooks",
+   "chatgpt": "ASICS"
+  }
+ }
+}

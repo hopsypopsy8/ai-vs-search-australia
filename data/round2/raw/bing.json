@@ -1,0 +1,170 @@
+{
+ "PH-short": {
+  "p1n": 2,
+  "org": [
+   "finder.com.au",
+   "finder.com.au",
+   "ozbargain.com.au",
+   "tpg.com.au",
+   "telstra.com.au",
+   "cnet.com",
+   "pcmag.com",
+   "nerdwallet.com",
+   "telechoice.com.au",
+   "tomsguide.com"
+  ],
+  "ads": [
+   "whistleout.com.au",
+   "kogan.com",
+   "canstar.com.au",
+   "amaysim.com.au",
+   "optus.com.au"
+  ],
+  "map": [],
+  "ai": ""
+ },
+ "PH-long": {
+  "p1n": 9,
+  "org": [
+   "finder.com.au",
+   "finder.com.au",
+   "shopback.com.au",
+   "whistleout.com.au",
+   "mozo.com.au",
+   "billhero.com.au",
+   "canstar.com.au",
+   "etel.com.au",
+   "bankmate.app",
+   "reviews.org"
+  ],
+  "ads": [
+   "finder.com.au"
+  ],
+  "map": [],
+  "ai": ""
+ },
+ "CI-short": {
+  "p1n": 2,
+  "org": [
+   "canstar.com.au",
+   "iselect.com.au",
+   "canstar.com.au",
+   "youi.com.au",
+   "comparethemarket.com.au",
+   "insurance.everyday.com.au",
+   "comparethemarket.com.au",
+   "suncorp.com.au",
+   "budgetdirect.com.au",
+   "bingle.com.au"
+  ],
+  "ads": [
+   "nrma.com.au",
+   "canstar.com.au",
+   "youi.com.au",
+   "budgetdirect.com.au"
+  ],
+  "map": [],
+  "ai": ""
+ },
+ "CI-long": {
+  "p1n": 2,
+  "org": [
+   "racq.com.au",
+   "carsguide.com.au",
+   "motoramatoyota.com.au",
+   "canstar.com.au",
+   "raa.com.au",
+   "brisbane.qld.gov.au",
+   "nrma.com.au",
+   "allianz.com.au",
+   "nrma.com.au",
+   "racv.com.au"
+  ],
+  "ads": [
+   "youi.com.au",
+   "comparethemarket.com.au",
+   "finder.com.au",
+   "suncorp.com.au"
+  ],
+  "map": [],
+  "ai": ""
+ },
+ "HD-short": {
+  "p1n": 10,
+  "org": [
+   "stylemagazines.com.au",
+   "localsearch.com.au",
+   "stefan.com.au",
+   "coandpacesalons.com",
+   "elevatesalon.com.au",
+   "hairzoom.com.au",
+   "elysiumhairbrisbane.com.au",
+   "urbanhairloft.com.au",
+   "milkhair.com",
+   "starworks.com.au"
+  ],
+  "ads": [],
+  "map": [
+   "Elysium Hair Brisbane",
+   "Elevate Salon",
+   "Co and Pace Salons"
+  ],
+  "ai": ""
+ },
+ "HD-long": {
+  "p1n": 10,
+  "org": [
+   "fresha.com",
+   "fresha.com",
+   "yelp.com",
+   "localsearch.com.au",
+   "yelp.com",
+   "wordofmouth.com.au",
+   "threebestrated.com.au",
+   "toniandguy.com.au",
+   "hairzoom.com.au",
+   "elevatesalon.com.au"
+  ],
+  "ads": [],
+  "map": [],
+  "ai": ""
+ },
+ "RS-short": {
+  "p1n": 10,
+  "org": [
+   "pedestrian.tv",
+   "runstopshop.com.au",
+   "rebelsport.com.au",
+   "runningwarehouse.com.au",
+   "therunningshop.com.au",
+   "runnersworld.com",
+   "7news.com.au",
+   "t3.com",
+   "modpodpodiatry.com.au",
+   "theathletesfoot.com.au"
+  ],
+  "ads": [
+   "frankie4.com"
+  ],
+  "map": [],
+  "ai": ""
+ },
+ "RS-long": {
+  "p1n": 10,
+  "org": [
+   "runnersworld.com",
+   "runrepeat.com",
+   "properfolio.com.au",
+   "runningwarehouse.com.au",
+   "runrepeat.com",
+   "theathletesfoot.com.au",
+   "modpodpodiatry.com.au",
+   "runtothefinish.com",
+   "modpodpodiatry.com.au",
+   "shape.com"
+  ],
+  "ads": [],
+  "map": [],
+  "ai": ""
+ }
+}
