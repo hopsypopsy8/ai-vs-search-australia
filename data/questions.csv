@@ -1,0 +1,9 @@
+question_id,category,style,text
+PH-short,Phone plans,Short search,cheap phone plan
+PH-long,Phone plans,Real sentence,I want the cheapest month-to-month phone plan in Australia with at least 40GB of data. I don't need international calls and I'd prefer the Telstra network. What should I get?
+CI-short,Car insurance,Short search,cheap car insurance qld
+CI-long,Car insurance,Real sentence,"I'm 30, live in Brisbane, drive a 2019 Toyota Corolla and park on the street. I want comprehensive car insurance with a low excess. Which insurer should I go with?"
+HD-short,"Hairdresser, Brisbane CBD",Short search,hairdresser brisbane cbd
+HD-long,"Hairdresser, Brisbane CBD",Real sentence,"I need a good hairdresser in Brisbane CBD for a women's cut and colour this week, under $250, with good reviews. Who should I book?"
+RS-short,Running shoes,Short search,best running shoes australia
+RS-long,Running shoes,Real sentence,"I'm a beginner runner in Australia with flat feet, running about 15km a week. I need cushioned running shoes under $200. What should I buy?"

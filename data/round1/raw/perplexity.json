@@ -1,0 +1,208 @@
+{
+ "_note": "Perplexity, signed in (free, 'Pro preview' banner shown), new session per question, 5 Dec 2026 ~5:20pm AEST. named = businesses/products it recommends, in order. links = sources list (Links tab).",
+ "PH-short": {
+  "named": [
+   "Cmobile",
+   "Kogan Mobile",
+   "Coles Mobile",
+   "Lebara",
+   "amaysim",
+   "Dodo",
+   "Moose Mobile",
+   "Boost Mobile"
+  ],
+  "links": [
+   "finder.com.au",
+   "cmobile.com.au",
+   "whistleout.com.au",
+   "nine.com.au",
+   "canstarblue.com.au",
+   "au.pcmag.com",
+   "textnow.com",
+   "bestphoneplans.net"
+  ],
+  "obs": "#1 pick is Cmobile, sourced from Cmobile's own blog (Perplexity even flags it as 'marketing claims'). Cmobile does not rank in Google top 10 for this. Google's top brands (ALDI, Boost, Telstra, Kogan, Everyday) mostly absent; only Kogan and Boost overlap."
+ },
+ "PH-long": {
+  "named": [
+   "ALDI Mobile",
+   "Belong",
+   "Boost",
+   "Telstra"
+  ],
+  "links": [
+   "medicalmoney.com",
+   "telstra.com.au",
+   "bankmate.app",
+   "gadgetguy.com.au",
+   "billhero.com.au",
+   "canstar.com.au",
+   "finder.com.au",
+   "techradar.com"
+  ],
+  "obs": "Recommends ALDI Mobile $39; Google AIO recommended Tangerine + Belong. Main source is medicalmoney.com (a site unrelated to telco) - not in Google top 10."
+ },
+ "CI-short": {
+  "named": [
+   "Bingle",
+   "AAMI",
+   "Budget Direct",
+   "Apia",
+   "Suncorp",
+   "ING",
+   "Coles",
+   "Allianz",
+   "ROLLiN'",
+   "Everyday Insurance"
+  ],
+  "links": [
+   "choice.com.au",
+   "finder.com.au",
+   "budgetdirect.com.au",
+   "canstar.com.au",
+   "comparethemarket.com.au",
+   "insurance.everyday.com.au",
+   "statements.qld.gov.au",
+   "bingle.com.au"
+  ],
+  "obs": "Leads with Bingle, AAMI, Budget Direct - built from CHOICE and Finder price surveys. Similar brand set to Google, but RACQ (Google #1 organic) and Youi are not mentioned."
+ },
+ "CI-long": {
+  "named": [
+   "AAMI",
+   "ROLLiN'",
+   "Budget Direct",
+   "Bingle",
+   "Suncorp",
+   "Youi"
+  ],
+  "links": [
+   "choice.com.au",
+   "canstar.com.au",
+   "finder.com.au",
+   "aap.com.au",
+   "mozo.com.au",
+   "youi.com.au",
+   "racv.com.au",
+   "shopback.com.au",
+   "drive.com.au"
+  ],
+  "obs": "Shortlist AAMI, ROLLiN', Budget Direct. ROLLiN' again in the top 3 (as in Google AIO) on the strength of a Canstar award. RACQ, a QLD insurer, isn't mentioned."
+ },
+ "HD-short": {
+  "named": [
+   "Benscissorhands (Kelvin Grove)",
+   "Epic Hair Designs (Bardon)",
+   "Fgdolls hair (West End)",
+   "Elysium Hair Brisbane",
+   "Tsiknaris Hair",
+   "Orb Hair Beauty",
+   "Ido Hair Brisbane",
+   "The Mane Society",
+   "STONE. The Studio",
+   "Bambi And Bear",
+   "Co and Pace Salons",
+   "Elevate Salon",
+   "TONI&GUY"
+  ],
+  "links": [
+   "localsearch.com.au",
+   "starworks.com.au",
+   "coandpacesalons.com",
+   "whereis.com",
+   "ido-hair-brisbane-ynyz.vercel.app",
+   "elevatesalon.com.au",
+   "stylemagazines.com.au",
+   "elysiumhairbrisbane.com.au",
+   "benscissorhands.com.au",
+   "epichairdesigns.com.au",
+   "instagram.com",
+   "tsiknarishair.com",
+   "orbhair.com.au",
+   "facebook.com",
+   "themanesociety.com.au",
+   "stonethestudio.com.au",
+   "bambiandbear.com.au"
+  ],
+  "obs": "Shows a 10-salon map list first, most NOT in the CBD (Kelvin Grove, Bardon, West End). Only Elysium, Elevate, Co and Pace, Toni&Guy overlap with Google. Cites a hobby site on vercel.app for Ido Hair. Uses live opening hours ('it's Saturday 5:23pm')."
+ },
+ "HD-long": {
+  "named": [
+   "Elysium Hair Brisbane",
+   "Beleza & Co.",
+   "Creative Square",
+   "(map list) Kaitlyn Wagner",
+   "Eve & Co",
+   "LS Hair Studio",
+   "Orb Hair",
+   "LALA Hair Studio",
+   "Haven Hair",
+   "Level 10"
+  ],
+  "links": [
+   "kaitlynwagner.com.au",
+   "eveandcohair.com.au",
+   "lshairstudio.com.au",
+   "orbhair.com.au",
+   "lalahairstudio.com",
+   "elysiumhairbrisbane.com.au",
+   "havenhairbne.com",
+   "level10thestudio.com",
+   "belezaeco.com.au",
+   "creativesquare.com.au"
+  ],
+  "obs": "Top pick Elysium (also Google map #2 and AIO). #2/#3 Beleza & Co and Creative Square not in Google. Map list salons are in Hawthorne/Camp Hill - not CBD. Explicitly warns against Orb Hair from review text. Says it couldn't find prices - Google AIO's pick Rixon Hair (which publishes prices) is absent."
+ },
+ "RS-short": {
+  "named": [
+   "ASICS Novablast 5/6",
+   "Brooks Ghost 17",
+   "Hoka Clifton 10",
+   "Nike Pegasus 41/42",
+   "Mizuno Wave Rider 29",
+   "ASICS Gel-Kayano 32/33",
+   "Brooks Adrenaline GTS 24",
+   "ASICS Gel-Nimbus 27",
+   "New Balance 1080",
+   "Brooks Glycerin",
+   "adidas Adizero Evo SL",
+   "adidas Questar 3",
+   "Salomon Genesis",
+   "NB Hierro v9",
+   "ASICS Trabuco Max 4"
+  ],
+  "links": [
+   "therunningkit.com",
+   "manofmany.com",
+   "bestaussiewear.com",
+   "pedestrian.tv",
+   "runningwarehouse.com.au",
+   "nestpath.com.au",
+   "shopback.com.au",
+   "rebelsport.com.au",
+   "7news.com.au"
+  ],
+  "obs": "Sources are lifestyle/news sites (Man of Many, Pedestrian, 7News, ShopBack) - only runningwarehouse.com.au overlaps with Google's top 10. RunRepeat (Google #1 and AIO's main source) not used."
+ },
+ "RS-long": {
+  "named": [
+   "ASICS GT-2000 15",
+   "ASICS Gel-Nimbus 28",
+   "Brooks Adrenaline GTS 24",
+   "Brooks Glycerin 23"
+  ],
+  "links": [
+   "rebelsport.com.au",
+   "rtings.com",
+   "therunningshop.com.au",
+   "thegoodrun.com.au",
+   "sportspower.com.au",
+   "therunningkit.com",
+   "runningwarehouse.com.au",
+   "bestaussiewear.com",
+   "runnersparadise.com.au",
+   "runnersworldonline.com.au"
+  ],
+  "obs": "Pick ASICS GT-2000 15 - Google AIO picked GT-1000 15, Adrenaline GTS 25, NB 860, HOKA Arahi. Only Brooks Adrenaline overlaps (different version). Sources are retailers + RTINGS; podiatry blogs that own Google's top 10 not cited (only runnersworldonline overlaps)."
+ }
+}

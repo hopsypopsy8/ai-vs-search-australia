@@ -1,0 +1,33 @@
+round,run,ai,question_id,top_pick_as_written,top_pick_business
+1,1,Google AI Overview,PH-short,Kogan Mobile,Kogan Mobile
+1,1,Perplexity,PH-short,Cmobile,Cmobile
+1,1,Claude,PH-short,TPG,TPG
+1,1,ChatGPT,PH-short,Moose Mobile,Moose Mobile
+1,1,Google AI Overview,PH-long,Tangerine,Tangerine
+1,1,Perplexity,PH-long,ALDI Mobile,ALDI Mobile
+1,1,Claude,PH-long,Tangerine,Tangerine
+1,1,ChatGPT,PH-long,Belong,Belong
+1,1,Google AI Overview,CI-short,Budget Direct,Budget Direct
+1,1,Perplexity,CI-short,Bingle,Bingle
+1,1,Claude,CI-short,Budget Direct,Budget Direct
+1,1,ChatGPT,CI-short,AAMI,AAMI
+1,1,Google AI Overview,CI-long,Budget Direct + ROLLiN' (joint),Budget Direct
+1,1,Perplexity,CI-long,AAMI,AAMI
+1,1,Claude,CI-long,ROLLiN',ROLLiN'
+1,1,ChatGPT,CI-long,Budget Direct,Budget Direct
+1,1,Google AI Overview,HD-short,Elysium Hair Brisbane,Elysium Hair Brisbane
+1,1,Perplexity,HD-short,Benscissorhands (Kelvin Grove),Benscissorhands (Kelvin Grove)
+1,1,Claude,HD-short,Co and Pace Salons,Co and Pace Salons
+1,1,ChatGPT,HD-short,Elysium Hair Brisbane,Elysium Hair Brisbane
+1,1,Google AI Overview,HD-long,Rixon Hair,Rixon Hair
+1,1,Perplexity,HD-long,Elysium Hair Brisbane,Elysium Hair Brisbane
+1,1,Claude,HD-long,Elysium Hair Brisbane,Elysium Hair Brisbane
+1,1,ChatGPT,HD-long,Urban Hair Loft,Urban Hair Loft
+1,1,Google AI Overview,RS-short,adidas Adizero Evo SL,adidas
+1,1,Perplexity,RS-short,ASICS Novablast,ASICS
+1,1,Claude,RS-short,Nike Pegasus 42,Nike
+1,1,ChatGPT,RS-short,ASICS Superblast 3,ASICS
+1,1,Google AI Overview,RS-long,ASICS GT-1000 15,ASICS
+1,1,Perplexity,RS-long,ASICS GT-2000 15,ASICS
+1,1,Claude,RS-long,Brooks Adrenaline GTS 25,Brooks
+1,1,ChatGPT,RS-long,New Balance 860v14,New Balance
