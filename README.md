@@ -6,6 +6,8 @@ Ask ChatGPT which phone plan to get and it names a few businesses for you. We wa
 
 **59%** of the businesses Perplexity, Claude and ChatGPT recommended were not on page 1 of Google, Bing *or* Brave for the same question.
 
+**Read the full report: [hopsysv.com/field-notes/ai-recommended-businesses-vs-google-australia](https://hopsysv.com/field-notes/ai-recommended-businesses-vs-google-australia)**
+
 This repo holds the raw data, the screenshots and the script that recalculates every number in the report.
 
 ## How we get 59%
@@ -143,6 +145,8 @@ Same question, same AI, different round. Overlap is the businesses named in both
 - Specific questions get a different, shorter list. 37 to 47% of those businesses don't rank even for the short search.
 - Half of the AI top picks weren't on page 1 of any engine.
 - AI answers change between runs, so you need to check more than once to know where you stand.
+
+The full write-up is at [hopsysv.com](https://hopsysv.com/field-notes/ai-recommended-businesses-vs-google-australia).
 
 ## The questions
 
